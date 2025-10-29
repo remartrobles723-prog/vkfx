@@ -1,0 +1,23 @@
+[binaries]
+c = '/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/bin/aarch64-linux-android21-clang'
+cpp = '/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/bin/aarch64-linux-android21-clang++'
+ar = '/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/bin/llvm-ar'
+strip = '/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/bin/llvm-strip'
+pkgconfig = '/data/data/com.termux/files/usr/bin/pkg-config'
+
+[host_machine]
+system = 'android'
+cpu_family = 'aarch64'
+cpu = 'aarch64'
+endian = 'little'
+
+[properties]
+sys_root = '/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/sysroot'
+needs_exe_wrapper = true
+pkg_config_libdir = ['/data/data/com.termux/files/usr/lib/pkgconfig', '/data/data/com.termux/files/usr/share/pkgconfig']
+
+[built-in options]
+c_args = ['--sysroot=/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/sysroot', '-DANDROID', '-fPIC', '-I/data/data/com.termux/files/usr/include', '-I/data/data/com.termux/files/home/vkBasalt/ndk_include']
+cpp_args = ['--sysroot=/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/sysroot', '-DANDROID', '-fPIC', '-I/data/data/com.termux/files/usr/include', '-I/data/data/com.termux/files/home/vkBasalt/ndk_include']
+c_link_args = ['--sysroot=/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/sysroot', '-L/data/data/com.termux/files/usr/lib']
+cpp_link_args = ['--sysroot=/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/sysroot', '-L/data/data/com.termux/files/usr/lib']

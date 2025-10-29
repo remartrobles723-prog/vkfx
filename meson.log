@@ -1,0 +1,33 @@
+The Meson build system
+Version: 1.9.1
+Source dir: /data/data/com.termux/files/home/vkBasalt
+Build dir: /data/data/com.termux/files/home/vkBasalt/build-android
+Build type: cross build
+Project name: vkBasalt
+Project version: undefined
+C compiler for the host machine: /data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/bin/aarch64-linux-android21-clang (clang 20.1.1 "clang version 20.1.1 (https://github.com/llvm/llvm-project 424c2d9b7e4de40d0804dd374721e6411c27d1d1)")
+C linker for the host machine: /data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/bin/aarch64-linux-android21-clang ld.lld 20.1.1
+C++ compiler for the host machine: /data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/bin/aarch64-linux-android21-clang++ (clang 20.1.1 "clang version 20.1.1 (https://github.com/llvm/llvm-project 424c2d9b7e4de40d0804dd374721e6411c27d1d1)")
+C++ linker for the host machine: /data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/bin/aarch64-linux-android21-clang++ ld.lld 20.1.1
+C compiler for the build machine: cc (clang 21.1.4 "clang version 21.1.4")
+C linker for the build machine: cc ld.lld 21.1.4
+C++ compiler for the build machine: c++ (clang 21.1.4 "clang version 21.1.4")
+C++ linker for the build machine: c++ ld.lld 21.1.4
+Build machine cpu family: aarch64
+Build machine cpu: aarch64
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Target machine cpu family: aarch64
+Target machine cpu: aarch64
+Program glslangValidator found: YES (/data/data/com.termux/files/usr/bin/glslangValidator)
+Compiler for C++ supports arguments -Wno-unknown-pragmas: YES 
+Configuring config_paths.hpp using configuration
+Configuring vkBasalt.json using configuration
+Build targets in project: 2
+
+vkBasalt undefined
+
+  User defined options
+    Cross files: android.cross
+
+Found ninja-1.13.1 at /data/data/com.termux/files/usr/bin/ninja

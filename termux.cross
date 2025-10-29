@@ -1,0 +1,12 @@
+[binaries]
+c = '/data/data/com.termux/files/usr/bin/clang'
+cpp = '/data/data/com.termux/files/usr/bin/clang++'
+ar = '/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/bin/llvm-ar'
+strip = '/data/data/com.termux/files/home/vkBasalt/android-ndk-r29-beta1/toolchains/llvm/prebuilt/linux-aarch64/bin/llvm-strip'
+pkgconfig = '/data/data/com.termux/files/usr/bin/pkg-config'
+
+[host_machine]
+system = 'linux'
+cpu_family = 'aarch64'
+cpu = 'aarch64'
+endian = 'little'
