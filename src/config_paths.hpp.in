@@ -1,0 +1,4 @@
+#pragma once
+
+#define SYSCONFDIR "@CMAKE_INSTALL_FULL_SYSCONFDIR@/vkBasalt"
+#define DATADIR "@CMAKE_INSTALL_FULL_DATADIR@/vkBasalt"
